@@ -1,0 +1,75 @@
+W.Fit – app de treino (versão instalável e offline)
+====================================================
+
+O que tem nesta pasta
+---------------------
+index.html             o app inteiro (fichas, animações, registro, cronômetros)
+manifest.webmanifest   nome, cores e ícone usados na instalação
+sw.js                  arquivo que permite usar o app sem internet
+icons/                 ícones do app (tela inicial e gaveta de apps)
+
+Não renomeie nem separe os arquivos: publique a pasta inteira.
+
+
+1) PUBLICAR NA INTERNET (grátis) – escolha UMA opção
+---------------------------------------------------
+
+Opção A – Netlify (mais fácil, só arrastar)
+  1. Descompacte este .zip no computador.
+  2. Acesse https://app.netlify.com/drop e crie uma conta grátis.
+  3. Arraste a pasta "wfit" inteira para a área indicada na página.
+  4. Em alguns segundos aparece um link tipo https://nome-aleatorio.netlify.app
+  5. (Opcional) Em "Site configuration" > "Change site name", troque para algo
+     como wfit-wesley → o link vira https://wfit-wesley.netlify.app
+
+Opção B – GitHub Pages
+  1. Crie uma conta em https://github.com e um repositório público chamado "wfit".
+  2. Clique em "Add file" > "Upload files" e envie TODO o conteúdo da pasta
+     (index.html, manifest.webmanifest, sw.js e a pasta icons). Clique em "Commit".
+  3. Vá em Settings > Pages > "Deploy from a branch" > branch "main" > pasta "/ (root)" > Save.
+  4. Em 1–2 minutos o app fica em https://SEU-USUARIO.github.io/wfit/
+
+
+2) INSTALAR NO ANDROID
+----------------------
+  1. Abra o link do app no Chrome do celular.
+  2. Toque no menu ⋮ > "Instalar app" (ou "Adicionar à tela inicial" > Instalar).
+  3. O W.Fit aparece na gaveta de apps, abre em tela cheia e funciona sem internet.
+  Dica: abra o app uma vez com internet logo após instalar, para ele guardar as fontes.
+
+
+3) BACKUP – IMPORTANTE
+----------------------
+Nesta versão os dados ficam SÓ no celular (não sincronizam com a conta Claude).
+Se limpar os dados do Chrome, desinstalar o app ou trocar de celular, eles somem.
+
+  • Aba Progresso > "Exportar backup": baixa um arquivo .json. Guarde no Google
+    Drive ou mande para você mesmo no WhatsApp. Faça isso a cada 1–2 semanas.
+  • Para restaurar: aba Progresso > "Importar backup" e escolha o arquivo.
+
+
+4) TRAZER OS DADOS DA VERSÃO QUE RODA NO CLAUDE
+-----------------------------------------------
+  1. Na versão do Claude: aba Progresso > "Copiar backup dos dados".
+  2. Mande esse texto para você mesmo (WhatsApp, e-mail, bloco de notas).
+  3. No app novo: aba Progresso > "Colar backup em texto" > cole > "Importar texto".
+  4. A data de início do plano não vem junto: informe de novo na aba Hoje.
+     As notas dos exercícios também não vêm; copie as mais importantes à mão.
+
+
+5) ATUALIZAR O APP DEPOIS
+-------------------------
+  1. Substitua os arquivos alterados (normalmente só o index.html).
+  2. No arquivo sw.js, troque  const VERSAO = 'wfit-v1';  por 'wfit-v2' (e assim por diante).
+  3. Publique de novo (Netlify: arraste a pasta de novo em "Deploys";
+     GitHub: envie os arquivos novos).
+  4. Abra o app com internet: a versão nova carrega sozinha. Seus dados são mantidos.
+
+
+6) QUER UM APK?
+---------------
+Com o app já publicado (passo 1), acesse https://www.pwabuilder.com, cole o link
+do app e escolha "Android" para gerar um pacote instalável.
+Para uso pessoal, a instalação pelo Chrome (passo 2) já faz o mesmo.
+
+Fonte do logo: Misery Gymnast, by Chequered Ink (uso pessoal).
