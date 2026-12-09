@@ -1,6 +1,6 @@
 // W.Fit – service worker: permite usar o app sem internet.
 // Ao publicar uma versão nova, troque o número abaixo (v1 → v2…).
-const VERSAO = 'wfit-v3';
+const VERSAO = 'wfit-v4';
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'];
 
